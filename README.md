@@ -8,7 +8,11 @@ Mini Project: Full Stack Web Development — Frontend + Backend + Database + Git
 
 **ชื่อกลุ่ม:** Non Nai Dee Beachfront Resort
 
+🌐 **เว็บไซต์ (ออนไลน์):** https://non-nai-dee.onrender.com
+
 **GitHub:** https://github.com/beamphatthaphon/non-nai-dee
+
+> เว็บออนไลน์ใช้ Render แบบฟรี ถ้าไม่มีคนเข้าราว 15 นาที เว็บจะหลับ การเปิดครั้งแรกอาจต้องรอ 30–60 วินาที
 
 ## เทคโนโลยีที่ใช้
 
