@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Coral Twin — Non Nai Dee</title>
+  <defs>
+    <linearGradient id="ct-pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cde8ea"/><stop offset=".55" stop-color="#cde8ea"/>
+      <stop offset=".56" stop-color="#6cc8cc"/><stop offset="1" stop-color="#46afb6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#f5ece4"/>
+
+  <!-- window over the desk -->
+  <rect x="470" y="80" width="280" height="200" fill="url(#ct-pool)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round">
+    <path d="M500 220 q12 -5 24 0 t24 0"/><path d="M640 250 q12 -5 24 0 t24 0"/>
+  </g>
+  <path d="M700 190 C694 150 700 120 716 96" fill="none" stroke="#8a6a4a" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#4f8a62" stroke-width="5" stroke-linecap="round">
+    <path d="M716 96 C696 88 678 94 668 108"/><path d="M716 96 C732 84 748 86 758 96"/><path d="M716 96 C720 80 712 66 702 60"/>
+  </g>
+  <rect x="470" y="80" width="280" height="200" fill="none" stroke="#8a6a4a" stroke-width="9"/>
+  <line x1="610" y1="80" x2="610" y2="280" stroke="#8a6a4a" stroke-width="6"/>
+
+  <!-- dive gear on hooks -->
+  <line x1="40" y1="120" x2="160" y2="120" stroke="#8f6845" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="72" cy="160" rx="22" ry="14" fill="none" stroke="#2f8f95" stroke-width="6"/>
+  <line x1="72" y1="122" x2="72" y2="146" stroke="#2f8f95" stroke-width="3"/>
+  <path d="M120 122 L108 210 L128 214 Z" fill="#e07a5f"/>
+  <path d="M140 122 L132 210 L152 212 Z" fill="#e07a5f"/>
+
+  <!-- floor -->
+  <rect y="440" width="800" height="160" fill="#dcc6a6"/>
+  <g stroke="#cdb491" stroke-width="2"><line x1="0" y1="490" x2="800" y2="490"/><line x1="0" y1="545" x2="800" y2="545"/></g>
+
+  <!-- long desk -->
+  <rect x="460" y="300" width="300" height="14" rx="3" fill="#a8805a"/>
+  <rect x="470" y="314" width="10" height="126" fill="#8f6845"/><rect x="740" y="314" width="10" height="126" fill="#8f6845"/>
+  <rect x="520" y="276" width="60" height="24" rx="4" fill="#f4ede3"/>
+  <circle cx="690" cy="286" r="14" fill="#7a9a4f"/>
+
+  <!-- twin beds -->
+  <g>
+    <rect x="40" y="290" width="160" height="96" rx="10" fill="#e8b8a2"/>
+    <rect x="30" y="456" width="180" height="20" rx="4" fill="#8f6845"/>
+    <rect x="30" y="380" width="180" height="80" rx="12" fill="#ffffff"/>
+    <rect x="58" y="346" width="124" height="44" rx="18" fill="#fbf8f2" stroke="#e6ddd0" stroke-width="2"/>
+    <rect x="30" y="414" width="180" height="28" fill="#e07a5f"/>
+    <line x1="30" y1="421" x2="210" y2="421" stroke="#f2a58c" stroke-width="2"/>
+  </g>
+  <g>
+    <rect x="270" y="290" width="160" height="96" rx="10" fill="#e8b8a2"/>
+    <rect x="260" y="456" width="180" height="20" rx="4" fill="#8f6845"/>
+    <rect x="260" y="380" width="180" height="80" rx="12" fill="#ffffff"/>
+    <rect x="288" y="346" width="124" height="44" rx="18" fill="#fbf8f2" stroke="#e6ddd0" stroke-width="2"/>
+    <rect x="260" y="414" width="180" height="28" fill="#e07a5f"/>
+    <line x1="260" y1="421" x2="440" y2="421" stroke="#f2a58c" stroke-width="2"/>
+  </g>
+  <!-- reading lamps -->
+  <g stroke="#8f6845" stroke-width="4" fill="none" stroke-linecap="round">
+    <path d="M120 290 L120 240 L150 230"/><path d="M350 290 L350 240 L320 230"/>
+  </g>
+  <path d="M140 222 L166 230 L156 246 Z" fill="#f2c14e"/>
+  <path d="M330 222 L304 230 L314 246 Z" fill="#f2c14e"/>
+  <!-- shared nightstand -->
+  <rect x="216" y="404" width="38" height="56" rx="4" fill="#a8805a"/>
+</svg>

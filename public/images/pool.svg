@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Infinity pool — Non Nai Dee</title>
+  <defs>
+    <linearGradient id="p-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfe8e9"/><stop offset="1" stop-color="#f5efe5"/>
+    </linearGradient>
+    <linearGradient id="p-pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd3d6"/><stop offset="1" stop-color="#46afb6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="420" fill="url(#p-sky)"/>
+
+  <!-- back palms -->
+  <path d="M90 400 C96 320 110 250 140 190" fill="none" stroke="#6b4a33" stroke-width="10" stroke-linecap="round"/>
+  <g fill="none" stroke="#4f8a62" stroke-width="7" stroke-linecap="round">
+    <path d="M140 190 C110 175 80 182 62 204"/><path d="M140 190 C130 160 104 150 82 152"/>
+    <path d="M140 190 C152 160 180 150 204 156"/><path d="M140 190 C172 188 194 204 204 226"/>
+  </g>
+  <path d="M720 400 C716 330 700 270 676 214" fill="none" stroke="#6b4a33" stroke-width="10" stroke-linecap="round"/>
+  <g fill="none" stroke="#4f8a62" stroke-width="7" stroke-linecap="round">
+    <path d="M676 214 C646 200 616 208 600 230"/><path d="M676 214 C668 184 642 174 620 176"/>
+    <path d="M676 214 C690 186 718 178 742 184"/><path d="M676 214 C708 214 730 230 740 252"/>
+  </g>
+
+  <!-- resort pavilions with Thai roofs -->
+  <rect x="170" y="290" width="460" height="120" fill="#f4ece0"/>
+  <g fill="#ffd59a">
+    <rect x="200" y="320" width="60" height="70"/><rect x="290" y="320" width="60" height="70"/>
+    <rect x="450" y="320" width="60" height="70"/><rect x="540" y="320" width="60" height="70"/>
+  </g>
+  <path d="M150 298 L280 220 L410 298 Z" fill="#7a5236"/>
+  <path d="M390 298 L520 220 L650 298 Z" fill="#6e4a32"/>
+  <path d="M280 220 C276 206 282 196 290 192" fill="none" stroke="#7a5236" stroke-width="6" stroke-linecap="round"/>
+  <path d="M520 220 C516 206 522 196 530 192" fill="none" stroke="#6e4a32" stroke-width="6" stroke-linecap="round"/>
+  <rect x="150" y="296" width="500" height="6" fill="#5a3b27"/>
+
+  <!-- deck -->
+  <rect y="408" width="800" height="192" fill="#eadcc5"/>
+
+  <!-- pool -->
+  <rect x="40" y="452" width="720" height="118" rx="22" fill="#f6efe3"/>
+  <rect x="52" y="462" width="696" height="98" rx="16" fill="url(#p-pool)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+    <path d="M100 494 q14 -6 28 0 t28 0"/><path d="M300 520 q14 -6 28 0 t28 0"/>
+    <path d="M520 490 q14 -6 28 0 t28 0"/><path d="M640 530 q14 -6 28 0 t28 0"/>
+  </g>
+
+  <!-- loungers & umbrellas on the deck -->
+  <g>
+    <line x1="150" y1="360" x2="150" y2="440" stroke="#8f6845" stroke-width="4"/>
+    <path d="M100 370 Q150 336 200 370 Z" fill="#ffffff"/>
+    <path d="M110 430 L180 430 L200 412 L207 417 L186 438 L110 438 Z" fill="#ffffff" stroke="#8f6845" stroke-width="2"/>
+
+    <line x1="400" y1="360" x2="400" y2="440" stroke="#8f6845" stroke-width="4"/>
+    <path d="M350 370 Q400 336 450 370 Z" fill="#e07a5f"/>
+    <path d="M360 430 L430 430 L450 412 L457 417 L436 438 L360 438 Z" fill="#ffffff" stroke="#8f6845" stroke-width="2"/>
+
+    <line x1="650" y1="360" x2="650" y2="440" stroke="#8f6845" stroke-width="4"/>
+    <path d="M600 370 Q650 336 700 370 Z" fill="#ffffff"/>
+    <path d="M610 430 L680 430 L700 412 L707 417 L686 438 L610 438 Z" fill="#ffffff" stroke="#8f6845" stroke-width="2"/>
+  </g>
+</svg>

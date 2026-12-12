@@ -1,0 +1,17 @@
+{
+  "name": "non-nai-dee",
+  "version": "1.0.0",
+  "description": "ระบบจองห้องพักโรงแรม Non Nai Dee อ่าวนาง กระบี่ (Full Stack: Express + MongoDB + Bootstrap)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node seed.js"
+  },
+  "keywords": ["hotel", "booking", "express", "mongodb", "bootstrap"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}

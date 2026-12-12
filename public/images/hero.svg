@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <title>Non Nai Dee Beachfront Resort — Ao Nang</title>
+  <defs>
+    <linearGradient id="h-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fd2d8"/>
+      <stop offset=".7" stop-color="#e6efe8"/>
+      <stop offset="1" stop-color="#f7efe2"/>
+    </linearGradient>
+    <linearGradient id="h-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a9aa0"/><stop offset="1" stop-color="#2a7c83"/>
+    </linearGradient>
+    <linearGradient id="h-pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd3d6"/><stop offset="1" stop-color="#46afb6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="640" fill="url(#h-sky)"/>
+  <circle cx="1180" cy="230" r="72" fill="#fff6df" opacity=".85"/>
+
+  <!-- far islands -->
+  <path d="M520 522 C530 492 552 484 566 500 C578 478 604 482 612 522 Z" fill="#a9bfb4"/>
+  <path d="M1330 522 C1338 494 1360 486 1370 502 C1382 482 1406 488 1414 522 Z" fill="#a9bfb4"/>
+  <!-- near karsts -->
+  <path d="M260 522 C270 452 306 430 326 466 C344 418 384 428 396 480 C406 470 420 486 424 522 Z" fill="#6a887b"/>
+  <path d="M820 522 C830 400 880 358 906 410 C926 328 988 318 1006 400 C1022 378 1048 394 1056 450 C1068 440 1082 456 1088 522 Z" fill="#567467"/>
+  <g stroke="#4c685c" stroke-width="4" fill="none" opacity=".7">
+    <path d="M930 380 L926 500"/><path d="M990 410 L986 510"/><path d="M330 470 L328 515"/>
+  </g>
+  <!-- longtail boat -->
+  <path d="M1160 572 L1250 572 L1268 552 L1258 578 L1168 580 Z" fill="#7a4b2e"/>
+  <rect x="1186" y="558" width="40" height="14" fill="#f4ede3"/>
+
+  <!-- sea -->
+  <rect y="520" width="1600" height="124" fill="url(#h-sea)"/>
+  <g stroke="#ffffff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round">
+    <line x1="1120" y1="545" x2="1240" y2="545"/><line x1="1150" y1="562" x2="1210" y2="562"/>
+    <line x1="420" y1="590" x2="500" y2="590"/><line x1="700" y1="560" x2="760" y2="560"/>
+  </g>
+
+  <!-- infinity pool -->
+  <rect y="640" width="1600" height="150" fill="url(#h-pool)"/>
+  <line x1="0" y1="641" x2="1600" y2="641" stroke="#e8f6f5" stroke-width="4" opacity=".85"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".45" stroke-width="4" stroke-linecap="round">
+    <path d="M300 690 q30 -10 60 0 t60 0"/><path d="M720 720 q30 -10 60 0 t60 0"/>
+    <path d="M1140 700 q30 -10 60 0 t60 0"/><path d="M520 760 q30 -10 60 0 t60 0"/>
+  </g>
+
+  <!-- deck -->
+  <rect y="784" width="1600" height="12" fill="#f6efe3"/>
+  <rect y="796" width="1600" height="104" fill="#e7d7bd"/>
+
+  <!-- umbrellas & loungers -->
+  <g>
+    <line x1="1120" y1="700" x2="1120" y2="840" stroke="#8f6845" stroke-width="6"/>
+    <path d="M1040 712 Q1120 660 1200 712 Z" fill="#f6efe3"/>
+    <path d="M1100 712 Q1120 670 1140 712 Z" fill="#e07a5f" opacity=".85"/>
+    <path d="M1060 840 L1150 840 L1180 812 L1190 818 L1158 850 L1060 850 Z" fill="#ffffff" stroke="#8f6845" stroke-width="3"/>
+
+    <line x1="1340" y1="700" x2="1340" y2="840" stroke="#8f6845" stroke-width="6"/>
+    <path d="M1260 712 Q1340 660 1420 712 Z" fill="#f6efe3"/>
+    <path d="M1320 712 Q1340 670 1360 712 Z" fill="#2f8f95" opacity=".85"/>
+    <path d="M1280 840 L1370 840 L1400 812 L1410 818 L1378 850 L1280 850 Z" fill="#ffffff" stroke="#8f6845" stroke-width="3"/>
+  </g>
+
+  <!-- palms framing -->
+  <path d="M110 900 C120 720 150 520 210 330" fill="none" stroke="#6b4a33" stroke-width="18" stroke-linecap="round"/>
+  <g fill="none" stroke="#3e6b4a" stroke-width="12" stroke-linecap="round">
+    <path d="M210 330 C150 300 90 315 50 360"/><path d="M210 330 C180 270 120 250 70 258"/>
+    <path d="M210 330 C230 268 290 248 340 262"/><path d="M210 330 C270 320 320 350 345 395"/>
+    <path d="M210 330 C214 280 200 236 176 214"/>
+  </g>
+  <path d="M1540 900 C1530 760 1500 600 1452 450" fill="none" stroke="#6b4a33" stroke-width="16" stroke-linecap="round"/>
+  <g fill="none" stroke="#3e6b4a" stroke-width="11" stroke-linecap="round">
+    <path d="M1452 450 C1400 424 1350 436 1318 474"/><path d="M1452 450 C1430 396 1380 380 1340 386"/>
+    <path d="M1452 450 C1474 396 1530 382 1574 394"/><path d="M1452 450 C1510 444 1560 470 1590 510"/>
+  </g>
+</svg>

@@ -1,0 +1,314 @@
+{
+  "info": {
+    "name": "Non Nai Dee — Hotel Booking API",
+    "description": "ทดสอบ REST API ระบบจองห้องพัก Non Nai Dee\n1) กด Login (admin) หรือ Login (member) ก่อน ระบบจะเก็บ token ไว้ในตัวแปร token ให้อัตโนมัติ\n2) ทุก request ส่ง Authorization: Bearer {{token}} ให้เอง\n3) POST การจองจะเก็บ _id ไว้ในตัวแปร bookingId สำหรับ GET / PUT / DELETE",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "bookingId",
+      "value": ""
+    },
+    {
+      "key": "roomId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "Login (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('เข้าสู่ระบบสำเร็จ', () => pm.response.to.have.status(200));",
+                  "pm.collectionVariables.set('token', pm.response.json().token);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"admin@nonnaidee.com\",\n  \"password\": \"nonnaidee-cai68\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Login (member)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('เข้าสู่ระบบสำเร็จ', () => pm.response.to.have.status(200));",
+                  "pm.collectionVariables.set('token', pm.response.json().token);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/auth/login",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"somchai@example.com\",\n  \"password\": \"example1234\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Register",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/auth/register",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"สมหญิง รักทะเล\",\n  \"email\": \"somying@example.com\",\n  \"phone\": \"0823456789\",\n  \"password\": \"Somying@2569\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Me",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/auth/me"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bookings",
+      "item": [
+        {
+          "name": "GET การจองทั้งหมด",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/bookings"
+          }
+        },
+        {
+          "name": "POST สร้างการจองใหม่",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('สร้างสำเร็จ 201', () => pm.response.to.have.status(201));",
+                  "pm.collectionVariables.set('bookingId', pm.response.json()._id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/bookings",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"room\": \"andaman-sea-view\",\n  \"checkIn\": \"2026-12-24\",\n  \"checkOut\": \"2026-12-27\",\n  \"guests\": 2,\n  \"rooms\": 1,\n  \"guestName\": \"สมชาย ใจดี\",\n  \"email\": \"somchai@example.com\",\n  \"phone\": \"0812345678\",\n  \"specialRequest\": \"ขอห้องชั้นสูง\"\n}"
+            }
+          }
+        },
+        {
+          "name": "GET การจอง 1 รายการ",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/bookings/{{bookingId}}"
+          }
+        },
+        {
+          "name": "PUT แก้ไขการจอง",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/bookings/{{bookingId}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"checkOut\": \"2026-12-28\",\n  \"specialRequest\": \"ขอห้องชั้นสูง และเตียงเสริม\"\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE ลบการจอง (admin)",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/bookings/{{bookingId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rooms",
+      "item": [
+        {
+          "name": "GET ห้องทั้งหมด + ห้องว่าง",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/rooms?checkIn=2026-12-24&checkOut=2026-12-27"
+          }
+        },
+        {
+          "name": "GET ห้อง 1 แบบ (slug)",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "url": "{{baseUrl}}/api/rooms/longtail-family-suite"
+          }
+        },
+        {
+          "name": "POST เพิ่มห้อง (admin)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('เพิ่มห้องสำเร็จ 201', () => pm.response.to.have.status(201));",
+                  "pm.collectionVariables.set('roomId', pm.response.json()._id);"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/rooms",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Seaside Studio\",\n  \"nameTh\": \"ซีไซด์ สตูดิโอ\",\n  \"category\": \"room\",\n  \"view\": \"sea\",\n  \"tagline\": \"เรียบง่าย ใกล้ทะเล\",\n  \"description\": \"สตูดิโอขนาดกะทัดรัด มองเห็นทะเลอันดามัน\",\n  \"price\": 3200,\n  \"maxGuests\": 2,\n  \"size\": 28,\n  \"bed\": \"เตียงควีนไซส์ 1 เตียง\",\n  \"totalRooms\": 4,\n  \"highlights\": [\"วิวทะเล\", \"ระเบียงส่วนตัว\"],\n  \"amenities\": [\"Wi-Fi ฟรี\", \"อาหารเช้า\"]\n}"
+            }
+          }
+        },
+        {
+          "name": "PUT แก้ไขห้อง (admin)",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": "{{baseUrl}}/api/rooms/{{roomId}}",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"price\": 3500,\n  \"totalRooms\": 5\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE ลบห้อง (admin)",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/rooms/{{roomId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Users",
+      "item": [
+        {
+          "name": "GET สมาชิกทั้งหมด (admin)",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/users"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Notifications",
+      "item": [
+        {
+          "name": "GET การแจ้งเตือนของฉัน",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/notifications"
+          }
+        },
+        {
+          "name": "PUT อ่านทั้งหมด",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/notifications/read-all"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Lagoon Pool Access — Non Nai Dee</title>
+  <defs>
+    <linearGradient id="lp-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe4e6"/><stop offset="1" stop-color="#f3f1e8"/>
+    </linearGradient>
+    <linearGradient id="lp-pool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7fd3d6"/><stop offset="1" stop-color="#3ea7ae"/>
+    </linearGradient>
+    <clipPath id="lp-door"><rect x="430" y="50" width="340" height="400"/></clipPath>
+  </defs>
+
+  <rect width="800" height="600" fill="#f2ebe1"/>
+
+  <!-- view through sliding door -->
+  <g clip-path="url(#lp-door)">
+    <rect x="430" y="50" width="340" height="400" fill="url(#lp-sky)"/>
+    <circle cx="520" cy="130" r="26" fill="#fff6df"/>
+    <path d="M460 245 C466 205 488 196 498 214 C508 186 534 190 540 245 Z" fill="#7d9b8d"/>
+    <path d="M630 245 C640 214 660 204 672 224 C684 198 708 204 716 245 Z" fill="#95ae9f"/>
+    <rect x="430" y="244" width="340" height="46" fill="#2f8f95"/>
+    <rect x="430" y="290" width="340" height="122" fill="url(#lp-pool)"/>
+    <line x1="430" y1="290" x2="770" y2="290" stroke="#e8f6f5" stroke-width="3"/>
+    <g fill="none" stroke="#ffffff" stroke-opacity=".6" stroke-width="3" stroke-linecap="round">
+      <path d="M450 320 q15 -6 30 0 t30 0"/>
+      <path d="M600 335 q15 -6 30 0 t30 0"/>
+      <path d="M500 365 q15 -6 30 0 t30 0"/>
+      <path d="M660 385 q15 -6 30 0 t30 0"/>
+    </g>
+    <rect x="430" y="410" width="340" height="40" fill="#c9a27a"/>
+    <g stroke="#b48c63" stroke-width="2"><line x1="430" y1="424" x2="770" y2="424"/><line x1="430" y1="438" x2="770" y2="438"/></g>
+    <!-- palm -->
+    <path d="M748 450 C738 360 742 300 760 236" fill="none" stroke="#8a6a4a" stroke-width="10" stroke-linecap="round"/>
+    <g fill="none" stroke="#3f7a52" stroke-width="7" stroke-linecap="round">
+      <path d="M760 236 C730 220 700 225 680 245"/>
+      <path d="M760 236 C740 200 710 190 690 195"/>
+      <path d="M760 236 C770 200 790 190 810 195"/>
+      <path d="M760 236 C790 230 810 245 820 265"/>
+    </g>
+    <!-- daybed -->
+    <rect x="556" y="414" width="160" height="10" fill="#8f6845"/>
+    <rect x="556" y="392" width="160" height="24" rx="6" fill="#ffffff"/>
+    <rect x="568" y="374" width="48" height="22" rx="9" fill="#e07a5f"/>
+    <rect x="622" y="376" width="44" height="20" rx="9" fill="#2f8f95"/>
+  </g>
+  <rect x="430" y="50" width="340" height="400" fill="none" stroke="#7a5c43" stroke-width="10"/>
+  <line x1="543" y1="50" x2="543" y2="450" stroke="#7a5c43" stroke-width="6"/>
+  <line x1="656" y1="50" x2="656" y2="450" stroke="#7a5c43" stroke-width="6"/>
+  <path d="M450 60 L500 60 L460 200 L450 200 Z" fill="#ffffff" opacity=".18"/>
+
+  <!-- floor -->
+  <rect y="450" width="800" height="150" fill="#dcc7a8"/>
+  <g stroke="#ccb390" stroke-width="2"><line x1="0" y1="495" x2="800" y2="495"/><line x1="0" y1="548" x2="800" y2="548"/></g>
+
+  <!-- art -->
+  <rect x="150" y="140" width="130" height="96" fill="#ffffff" stroke="#d8cbb7" stroke-width="4"/>
+  <g fill="none" stroke="#2f8f95" stroke-width="4" stroke-linecap="round">
+    <path d="M168 190 q12 -10 24 0 t24 0 t24 0 t24 0"/>
+    <path d="M168 210 q12 -10 24 0 t24 0 t24 0 t24 0" stroke="#7fd3d6"/>
+  </g>
+  <circle cx="240" cy="166" r="10" fill="#e07a5f"/>
+
+  <!-- bed -->
+  <rect x="40" y="282" width="340" height="112" rx="10" fill="#e3d5c1"/>
+  <g stroke="#d3c3ab" stroke-width="3">
+    <line x1="97" y1="290" x2="97" y2="388"/><line x1="154" y1="290" x2="154" y2="388"/>
+    <line x1="210" y1="290" x2="210" y2="388"/><line x1="266" y1="290" x2="266" y2="388"/>
+    <line x1="323" y1="290" x2="323" y2="388"/>
+  </g>
+  <rect x="25" y="452" width="370" height="24" rx="4" fill="#8f6845"/>
+  <rect x="25" y="382" width="370" height="76" rx="12" fill="#ffffff"/>
+  <rect x="62" y="346" width="125" height="48" rx="20" fill="#fbf8f2" stroke="#e6ddd0" stroke-width="2"/>
+  <rect x="232" y="346" width="125" height="48" rx="20" fill="#fbf8f2" stroke="#e6ddd0" stroke-width="2"/>
+  <rect x="25" y="414" width="370" height="28" fill="#2f8f95"/>
+  <line x1="25" y1="421" x2="395" y2="421" stroke="#7fd3d6" stroke-width="2"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Sunset Beach Villa — Non Nai Dee</title>
+  <defs>
+    <linearGradient id="sv-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#eea683"/>
+      <stop offset=".6" stop-color="#f8d3aa"/>
+      <stop offset="1" stop-color="#fcebd5"/>
+    </linearGradient>
+    <linearGradient id="sv-sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b8f95"/><stop offset="1" stop-color="#2a7178"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="430" fill="url(#sv-sky)"/>
+  <circle cx="570" cy="362" r="56" fill="#f2915f"/>
+  <!-- islands -->
+  <path d="M420 362 C428 322 448 314 460 334 C470 306 496 310 504 362 Z" fill="#8f7d84"/>
+  <path d="M690 362 C696 330 716 322 724 340 C734 318 756 324 764 362 Z" fill="#7b6c75"/>
+  <rect y="360" width="800" height="72" fill="url(#sv-sea)"/>
+  <g stroke="#f8c79f" stroke-opacity=".8" stroke-width="3" stroke-linecap="round">
+    <line x1="530" y1="374" x2="610" y2="374"/><line x1="545" y1="390" x2="595" y2="390"/>
+    <line x1="556" y1="406" x2="584" y2="406"/>
+  </g>
+  <!-- sand -->
+  <path d="M0 425 Q400 410 800 428 L800 600 L0 600 Z" fill="#ecd9bb"/>
+
+  <!-- villa -->
+  <rect x="40" y="398" width="360" height="30" fill="#b98b5f"/>
+  <rect x="70" y="298" width="300" height="104" fill="#f4ece0"/>
+  <rect x="94" y="318" width="112" height="82" fill="#ffd59a"/>
+  <rect x="230" y="318" width="116" height="82" fill="#ffd59a"/>
+  <g stroke="#b98b5f" stroke-width="4">
+    <line x1="150" y1="318" x2="150" y2="400"/><line x1="288" y1="318" x2="288" y2="400"/>
+  </g>
+  <path d="M30 306 L220 196 L410 306 Z" fill="#6e4a32"/>
+  <path d="M30 306 L410 306" stroke="#5a3b27" stroke-width="8"/>
+  <path d="M220 196 C214 180 222 168 232 162" fill="none" stroke="#6e4a32" stroke-width="7" stroke-linecap="round"/>
+  <path d="M62 290 L220 206 L378 290" fill="none" stroke="#8a5f40" stroke-width="3"/>
+
+  <!-- private pool -->
+  <rect x="94" y="446" width="452" height="92" rx="14" fill="#c79a6c"/>
+  <rect x="110" y="458" width="420" height="68" rx="10" fill="#63c3c8"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".65" stroke-width="3" stroke-linecap="round">
+    <path d="M140 478 q12 -5 24 0 t24 0"/>
+    <path d="M300 494 q12 -5 24 0 t24 0"/>
+    <path d="M430 480 q12 -5 24 0 t24 0"/>
+  </g>
+  <!-- loungers -->
+  <g fill="#ffffff" stroke="#8f6845" stroke-width="3">
+    <path d="M580 520 L660 520 L690 492 L700 498 L668 530 L580 530 Z"/>
+    <path d="M590 566 L670 566 L700 538 L710 544 L678 576 L590 576 Z"/>
+  </g>
+
+  <!-- palm -->
+  <path d="M720 590 C716 480 690 360 660 268" fill="none" stroke="#6b4a33" stroke-width="13" stroke-linecap="round"/>
+  <g fill="none" stroke="#3e6b4a" stroke-width="8" stroke-linecap="round">
+    <path d="M660 268 C620 250 585 262 565 290"/>
+    <path d="M660 268 C640 228 605 216 580 222"/>
+    <path d="M660 268 C676 226 708 214 736 222"/>
+    <path d="M660 268 C700 262 730 280 744 306"/>
+    <path d="M660 268 C664 236 656 208 640 192"/>
+  </g>
+  <circle cx="656" cy="282" r="7" fill="#7a5a3c"/>
+  <circle cx="668" cy="284" r="7" fill="#7a5a3c"/>
+</svg>

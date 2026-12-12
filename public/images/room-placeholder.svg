@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>ยังไม่มีภาพห้องพัก</title>
+  <rect width="800" height="600" fill="#f4ede3"/>
+  <rect y="430" width="800" height="170" fill="#e6d7c0"/>
+  <rect x="250" y="300" width="300" height="90" rx="12" fill="#e3d5c1"/>
+  <rect x="235" y="380" width="330" height="62" rx="12" fill="#ffffff"/>
+  <rect x="235" y="436" width="330" height="18" rx="4" fill="#c9b08c"/>
+  <rect x="270" y="350" width="110" height="40" rx="16" fill="#fbf8f2"/>
+  <rect x="420" y="350" width="110" height="40" rx="16" fill="#fbf8f2"/>
+  <g fill="#8a9aa0" font-family="sans-serif" text-anchor="middle">
+    <text x="400" y="200" font-size="28" letter-spacing="6">NON NAI DEE</text>
+    <text x="400" y="240" font-size="18">ภาพห้องพักจะแสดงที่นี่</text>
+  </g>
+</svg>
