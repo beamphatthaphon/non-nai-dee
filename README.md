@@ -8,6 +8,8 @@ Mini Project: Full Stack Web Development — Frontend + Backend + Database + Git
 
 **ชื่อกลุ่ม:** Non Nai Dee Beachfront Resort
 
+**GitHub:** https://github.com/beamphatthaphon/non-nai-dee
+
 ## เทคโนโลยีที่ใช้
 
 | ส่วน | เทคโนโลยี |
@@ -105,7 +107,7 @@ Mini Project: Full Stack Web Development — Frontend + Backend + Database + Git
 
 ### 2. ติดตั้ง
 ```bash
-git clone <ลิงก์ repository ของทีม>
+git clone https://github.com/beamphatthaphon/non-nai-dee.git
 cd "Non nai dee"
 npm install
 ```
