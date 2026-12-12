@@ -1,5 +1,12 @@
 // เพิ่มข้อมูลตัวอย่าง: ประเภทห้อง 9 แบบ + บัญชีแอดมิน + สมาชิกตัวอย่าง 2 คน + การจองตัวอย่าง 6 รายการ
 // ใช้คำสั่ง: npm run seed   (ข้อมูลการจองเดิมจะถูกลบและแทนที่ด้วยข้อมูลตัวอย่าง)
+// โหลดค่าจากไฟล์ .env (ถ้ามี) เช่น MONGODB_URI ของ MongoDB Atlas
+// ไฟล์ .env อยู่ใน .gitignore จึงไม่ขึ้น GitHub · ถ้าไม่มีไฟล์ จะใช้ MongoDB ในเครื่องแทน
+try {
+  process.loadEnvFile(); // มีใน Node.js 20.12 ขึ้นไป ไม่ต้องติดตั้งแพ็กเกจเพิ่ม
+} catch {
+  /* ไม่มีไฟล์ .env */
+}
 const mongoose = require('mongoose');
 const Room = require('./models/Room');
 const Booking = require('./models/Booking');
@@ -32,7 +39,7 @@ const sampleBookings = [
 
 async function seed() {
   await mongoose.connect(MONGODB_URI);
-  console.log('เชื่อมต่อ MongoDB สำเร็จ');
+  console.log(`เชื่อมต่อ MongoDB สำเร็จ (${mongoose.connection.host})`);
 
   // อัปเดต/เพิ่มประเภทห้อง (ใช้ slug เป็นตัวระบุ)
   for (const room of roomTypes) {

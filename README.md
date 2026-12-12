@@ -100,10 +100,8 @@ Mini Project: Full Stack Web Development — Frontend + Backend + Database + Git
 ## วิธีติดตั้งและรัน
 
 ### 1. สิ่งที่ต้องมี
-- [Node.js](https://nodejs.org/) เวอร์ชัน 18 ขึ้นไป
-- MongoDB อย่างใดอย่างหนึ่ง:
-  - **MongoDB Community Server** ติดตั้งในเครื่อง (ค่าเริ่มต้น `mongodb://127.0.0.1:27017`) หรือ
-  - **MongoDB Atlas** (ฟรี) — คัดลอก connection string มาใช้
+- [Node.js](https://nodejs.org/) เวอร์ชัน 20.12 ขึ้นไป (แนะนำ 22 LTS)
+- ฐานข้อมูล MongoDB — ทีมใช้ **MongoDB Atlas** (คลาวด์ ฟรี) ร่วมกัน ไม่ต้องติดตั้ง MongoDB ในเครื่อง
 
 ### 2. ติดตั้ง
 ```bash
@@ -112,23 +110,38 @@ cd "Non nai dee"
 npm install
 ```
 
-### 3. ใส่ข้อมูลตัวอย่าง (ห้องพัก 9 แบบ + บัญชีทดสอบ + การจอง 6 รายการ)
+### 3. ตั้งค่าฐานข้อมูล (ไฟล์ `.env`)
+คัดลอกไฟล์ตัวอย่างเป็น `.env` แล้วใส่ connection string ของ MongoDB Atlas (ขอจากหัวหน้าทีมในแชทกลุ่ม)
+```bash
+cp .env.example .env
+```
+```
+MONGODB_URI=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/nonnaidee?retryWrites=true&w=majority
+```
+- ไฟล์ `.env` มีรหัสผ่าน จึงอยู่ใน `.gitignore` และ**ไม่ขึ้น GitHub**
+- `server.js` และ `seed.js` อ่านไฟล์นี้เองด้วย `process.loadEnvFile()` ของ Node.js (ไม่ต้องติดตั้ง dotenv)
+- ถ้าไม่มีไฟล์ `.env` ระบบจะใช้ MongoDB ในเครื่องที่ `mongodb://127.0.0.1:27017/nonnaidee` แทน
+
+### 4. ใส่ข้อมูลตัวอย่าง (ครั้งแรกครั้งเดียว — ห้องพัก 9 แบบ + บัญชีทดสอบ + การจอง 6 รายการ)
 ```bash
 npm run seed
 ```
+> ⚠️ ฐานข้อมูล Atlas ใช้ร่วมกันทั้งทีม การรัน seed จะ**ล้างการจองของทุกคน** ให้รันเฉพาะตอนตั้งค่าครั้งแรกหรือเมื่อตกลงกันแล้ว
 
-### 4. รันเซิร์ฟเวอร์
+### 5. รันเซิร์ฟเวอร์
 ```bash
 npm start
 ```
-เปิดเบราว์เซอร์ที่ **http://localhost:3000**
+เปิดเบราว์เซอร์ที่ **http://localhost:3000** · หน้าจอ Terminal จะบอกว่าต่อฐานข้อมูลที่ไหน เช่น `✅ เชื่อมต่อ MongoDB สำเร็จ (xxx.mongodb.net)`
 
-> ถ้าใช้ MongoDB Atlas ให้กำหนด connection string ผ่านตัวแปร `MONGODB_URI` ก่อนรัน
-> ```bash
-> MONGODB_URI="mongodb+srv://<user>:<password>@cluster0.xxxxx.mongodb.net/nonnaidee" npm start
-> ```
-> (Windows PowerShell: `$env:MONGODB_URI="..."; npm start`)
-> แนะนำให้สร้าง database user สำหรับโปรเจกต์นี้โดยเฉพาะ และไม่ใส่รหัสผ่านจริงลงใน GitHub
+### ตั้งค่า MongoDB Atlas (ทำครั้งเดียว โดยหัวหน้าทีม)
+1. สมัคร / เข้าสู่ระบบที่ [cloud.mongodb.com](https://cloud.mongodb.com)
+2. สร้าง Cluster แบบ **Free (M0)** เลือก region ใกล้ไทย เช่น Singapore
+3. **Database Access** → สร้าง database user สำหรับโปรเจกต์นี้โดยเฉพาะ (ไม่ใช้รหัสผ่านที่ใช้ที่อื่น)
+4. **Network Access** → Add IP Address → **Allow access from anywhere** (`0.0.0.0/0`) เพื่อให้ทุกคนในทีมต่อได้
+5. **Connect** → Drivers → คัดลอก connection string แล้วเติม `/nonnaidee` หลัง `.mongodb.net`
+6. ใส่ในไฟล์ `.env` ของตัวเอง แล้วส่งให้เพื่อนในทีมทางแชทกลุ่ม
+7. ดูข้อมูลใน collection ได้ที่ **Browse Collections** ของ Atlas (ใช้แคปหน้าจอส่งงานได้)
 
 ## รายการ API
 

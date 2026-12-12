@@ -1,5 +1,12 @@
-// Non Nai Dee Beach Resort — ระบบจองห้องพัก
+// Non Nai Dee Beachfront Resort — ระบบจองห้องพัก
 // Express + MongoDB (Mongoose) และให้บริการหน้าเว็บจากโฟลเดอร์ public
+// โหลดค่าจากไฟล์ .env (ถ้ามี) เช่น MONGODB_URI ของ MongoDB Atlas
+// ไฟล์ .env อยู่ใน .gitignore จึงไม่ขึ้น GitHub · ถ้าไม่มีไฟล์ จะใช้ MongoDB ในเครื่องแทน
+try {
+  process.loadEnvFile(); // มีใน Node.js 20.12 ขึ้นไป ไม่ต้องติดตั้งแพ็กเกจเพิ่ม
+} catch {
+  /* ไม่มีไฟล์ .env */
+}
 const fs = require('fs');
 const path = require('path');
 const express = require('express');
@@ -57,7 +64,8 @@ app.use('/api', (req, res) => res.status(404).json({ message: 'ไม่พบ A
 async function start() {
   try {
     await mongoose.connect(MONGODB_URI);
-    console.log('✅ เชื่อมต่อ MongoDB สำเร็จ');
+    // แสดงแค่ชื่อเครื่องฐานข้อมูล ไม่แสดงรหัสผ่าน
+    console.log(`✅ เชื่อมต่อ MongoDB สำเร็จ (${mongoose.connection.host})`);
 
     // ถ้ายังไม่มีข้อมูลประเภทห้อง ให้เพิ่มให้อัตโนมัติ
     if ((await Room.countDocuments()) === 0) {
