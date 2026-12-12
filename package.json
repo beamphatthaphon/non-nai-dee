@@ -8,10 +8,19 @@
     "dev": "node --watch server.js",
     "seed": "node seed.js"
   },
-  "keywords": ["hotel", "booking", "express", "mongodb", "bootstrap"],
+  "keywords": [
+    "hotel",
+    "booking",
+    "express",
+    "mongodb",
+    "bootstrap"
+  ],
   "license": "MIT",
   "dependencies": {
     "express": "^4.21.2",
     "mongoose": "^8.9.5"
+  },
+  "engines": {
+    "node": ">=20.12"
   }
 }
