@@ -85,6 +85,50 @@ if (registerForm) {
     confirm: document.getElementById('confirmPassword'),
   };
 
+  // ---------- แถบวัดความแข็งแรงของรหัสผ่าน (สร้างด้วย JavaScript + DOM) ----------
+  const meter = document.createElement('div');
+  meter.className = 'mt-2';
+  meter.innerHTML = `
+    <div class="progress" style="height:6px" role="progressbar" aria-label="ความแข็งแรงของรหัสผ่าน">
+      <div class="progress-bar" style="width:0%"></div>
+    </div>
+    <small class="text-muted d-block mt-1">ใช้อย่างน้อย 8 ตัวอักษร ผสมตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก และตัวเลข</small>`;
+  f.password.closest('.input-group').after(meter); // แทรกต่อจากช่องรหัสผ่าน
+  const bar = meter.querySelector('.progress-bar');
+  const strengthText = meter.querySelector('small');
+
+  // ให้คะแนน 0–5 ตามความยาวและชนิดตัวอักษรที่ใช้
+  function passwordScore(pw) {
+    let score = 0;
+    if (pw.length >= 8) score++;
+    if (pw.length >= 12) score++;
+    if (/[a-z]/.test(pw) && /[A-Z]/.test(pw)) score++;
+    if (/\d/.test(pw)) score++;
+    if (/[^A-Za-z0-9]/.test(pw)) score++;
+    return score;
+  }
+
+  const STRENGTH_LEVELS = [
+    { max: 1, label: 'อ่อนมาก', color: 'bg-danger', width: 20 },
+    { max: 2, label: 'อ่อน', color: 'bg-danger', width: 40 },
+    { max: 3, label: 'พอใช้', color: 'bg-warning', width: 60 },
+    { max: 4, label: 'ดี', color: 'bg-info', width: 80 },
+    { max: 5, label: 'แข็งแรงมาก', color: 'bg-success', width: 100 },
+  ];
+
+  f.password.addEventListener('input', () => {
+    const pw = f.password.value;
+    if (!pw) {
+      bar.style.width = '0%';
+      strengthText.textContent = 'ใช้อย่างน้อย 8 ตัวอักษร ผสมตัวพิมพ์ใหญ่ ตัวพิมพ์เล็ก และตัวเลข';
+      return;
+    }
+    const level = STRENGTH_LEVELS.find((l) => passwordScore(pw) <= l.max);
+    bar.className = `progress-bar ${level.color}`;
+    bar.style.width = `${level.width}%`;
+    strengthText.textContent = `ความแข็งแรงของรหัสผ่าน: ${level.label}${pw.length < 8 ? ' (ยังสั้นเกินไป)' : ''}`;
+  });
+
   const validate = () =>
     [
       setValid(f.name, f.name.value.trim().length >= 2),
