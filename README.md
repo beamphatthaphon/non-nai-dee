@@ -184,6 +184,12 @@ API ที่ต้องเข้าสู่ระบบ ให้ส่ง he
 | DELETE | `/api/rooms/:id` | แอดมิน | ลบประเภทห้อง (ลบไม่ได้ถ้ายังมีการจองที่กำลังจะมาถึง) |
 | PUT | `/api/rooms/:id/image` | แอดมิน | เปลี่ยนภาพห้อง `{ image: "data:image/jpeg;base64,..." }` |
 
+### Health (สถานะระบบ)
+
+| Method | Endpoint | สิทธิ์ | คำอธิบาย |
+|---|---|---|---|
+| GET | `/api/health` | ทุกคน | ตรวจว่าเซิร์ฟเวอร์และฐานข้อมูลทำงานอยู่ `{ status, database, uptime, time }` (ใช้เป็น Health Check ของ Render ได้) |
+
 ### Notifications (การแจ้งเตือนของผู้ใช้ที่เข้าสู่ระบบ)
 
 | Method | Endpoint | สิทธิ์ | คำอธิบาย |
@@ -275,7 +281,7 @@ Non nai dee/
 
 | ชื่อ–นามสกุล | รหัสนักศึกษา | หน้าที่ |
 |---|---|---|
-| ภัทรภณ ติ๊บประวงษ์ | 6840010058 | Database + Admin: Mongoose Schema/Model, หน้าจัดการระบบ, seed data, Postman, README |
+| ภัทรภณ ติ๊บประวงษ์ | 6840010058 | Frontend: หน้าแรก, หน้าห้องพัก, ห้องอาหาร, สปา, กิจกรรม, ติดต่อเรา, CSS/Bootstrap |
 | ศดิศ ทองเนตร | 6840009971 | Frontend: ฟอร์มจอง, สมัครสมาชิก/เข้าสู่ระบบ, ตรวจสอบฟอร์มด้วย JavaScript/DOM |
 | ธงชัย บุญแปง | 6840009955 | Backend: Express server, REST API, ระบบสมาชิกและสิทธิ์, ตรวจห้องว่าง, ระบบแจ้งเตือน |
-| ปัญญา มิ่งเจริญ | 6840010848 | Frontend: หน้าแรก, หน้าห้องพัก, ห้องอาหาร, สปา, กิจกรรม, ติดต่อเรา, CSS/Bootstrap |
+| ปัญญา มิ่งเจริญ | 6840010848 | Database + Admin: Mongoose Schema/Model, หน้าจัดการระบบ, seed data, Postman, README |
