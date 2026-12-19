@@ -58,6 +58,19 @@ app.use('/api/rooms', roomRoutes);
 app.use('/api/bookings', bookingRoutes);
 app.use('/api/notifications', notificationRoutes);
 
+// GET /api/health — ตรวจสถานะเซิร์ฟเวอร์และการเชื่อมต่อฐานข้อมูล (ใช้เป็น Health Check ของ Render ได้)
+app.get('/api/health', (req, res) => {
+  const states = ['disconnected', 'connected', 'connecting', 'disconnecting'];
+  const database = states[mongoose.connection.readyState] || 'unknown';
+  const ok = database === 'connected';
+  res.status(ok ? 200 : 503).json({
+    status: ok ? 'ok' : 'error',
+    database,
+    uptime: Math.round(process.uptime()), // วินาทีที่เซิร์ฟเวอร์ทำงานมา
+    time: new Date().toISOString(),
+  });
+});
+
 // API ที่ไม่มีอยู่จริง
 app.use('/api', (req, res) => res.status(404).json({ message: 'ไม่พบ API นี้' }));
 
