@@ -6,7 +6,7 @@
 
 Mini Project: Full Stack Web Development — Frontend + Backend + Database + GitHub
 
-**ชื่อกลุ่ม:** Non Nai Dee Beachfront Resort
+**ชื่อกลุ่ม:** นอนไหนก็ได้
 
 🌐 **เว็บไซต์ (ออนไลน์):** https://non-nai-dee.onrender.com
 
@@ -277,7 +277,7 @@ Non nai dee/
 
 ## สมาชิกและหน้าที่
 
-**ชื่อกลุ่ม: Non Nai Dee Beachfront Resort**
+**ชื่อกลุ่ม: นอนไหนก็ได้**
 
 | ชื่อ–นามสกุล | รหัสนักศึกษา | หน้าที่ |
 |---|---|---|
