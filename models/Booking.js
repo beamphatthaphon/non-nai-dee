@@ -50,6 +50,10 @@ bookingSchema.pre('validate', function (next) {
   next();
 });
 
+// ดัชนี (index) ช่วยให้ MongoDB ค้นหาได้เร็วขึ้นเมื่อข้อมูลการจองมีจำนวนมาก
+bookingSchema.index({ room: 1, checkIn: 1, checkOut: 1 }); // ใช้ตอนเช็คห้องว่าง (utils/availability.js)
+bookingSchema.index({ user: 1, createdAt: -1 }); // ใช้ตอนเปิดหน้า "การจองของฉัน"
+
 const Booking = mongoose.model('Booking', bookingSchema);
 Booking.STATUSES = STATUSES;
 
